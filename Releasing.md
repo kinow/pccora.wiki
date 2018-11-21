@@ -1,3 +1,10 @@
+## PYPI
+
+```
+python setup.py sdist
+twine upload dist/pccora-??.tar.gz
+```
+
 ## Anaconda
 
 Example `.condarc`:
